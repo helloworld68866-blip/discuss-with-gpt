@@ -1,0 +1,4 @@
+interface:
+  display_name: "Discuss With GPT"
+  short_description: "Use web ChatGPT as a bounded second-opinion partner."
+  default_prompt: "Use $discuss-with-gpt to ask web ChatGPT for a second opinion on this plan, then summarize the useful points."
